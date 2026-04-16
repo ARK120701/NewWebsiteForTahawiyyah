@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — Tahawiyyah Institute</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    Enrollments now open for the 2025–2026 academic year &nbsp;|&nbsp;
+    <a href="contact.html">Questions? Contact Us &rarr;</a>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-emblem" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="23" cy="23" r="22" stroke="#C9A227" stroke-width="2"/>
+          <polygon points="23,6 25.8,16.6 36.7,16.6 27.9,23 30.7,33.6 23,27.2 15.3,33.6 18.1,23 9.3,16.6 20.2,16.6" fill="#C9A227"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-en">Tahawiyyah Institute</span>
+          <span class="logo-ar">معهد الطحاوية</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="curriculum.html">Curriculum</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html" class="nav-cta active">Enrol Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-content">
+      <span class="arabic-title">التسجيل</span>
+      <h1>Student Enrolment</h1>
+      <p>Take the first step on your journey of sacred knowledge. Complete the form below and our admissions team will be in touch within 3–5 working days.</p>
+    </div>
+  </div>
+
+  <!-- WHY JOIN STRIP -->
+  <div style="background:var(--cream);padding:40px 24px;border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center;">
+        <div>
+          <div style="font-size:1.8rem;margin-bottom:8px;">&#128218;</div>
+          <strong style="font-family:'Cinzel',serif;font-size:0.9rem;display:block;margin-bottom:4px;">Traditional Curriculum</strong>
+          <p style="font-size:0.82rem;color:var(--text-mid);">Classical texts taught with isnad</p>
+        </div>
+        <div>
+          <div style="font-size:1.8rem;margin-bottom:8px;">&#128119;</div>
+          <strong style="font-family:'Cinzel',serif;font-size:0.9rem;display:block;margin-bottom:4px;">Qualified Scholars</strong>
+          <p style="font-size:0.82rem;color:var(--text-mid);">Ijazah-holding teachers</p>
+        </div>
+        <div>
+          <div style="font-size:1.8rem;margin-bottom:8px;">&#128100;</div>
+          <strong style="font-family:'Cinzel',serif;font-size:0.9rem;display:block;margin-bottom:4px;">Small Class Sizes</strong>
+          <p style="font-size:0.82rem;color:var(--text-mid);">Individual attention for every student</p>
+        </div>
+        <div>
+          <div style="font-size:1.8rem;margin-bottom:8px;">&#11088;</div>
+          <strong style="font-family:'Cinzel',serif;font-size:0.9rem;display:block;margin-bottom:4px;">Ijazah on Completion</strong>
+          <p style="font-size:0.82rem;color:var(--text-mid);">Recognised certificate of scholarship</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIGN UP FORM -->
+  <section class="signup-section">
+    <div class="signup-wrap container">
+
+      <!-- SUCCESS MESSAGE (hidden by default) -->
+      <div id="successMsg" style="display:none;background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:28px 32px;text-align:center;margin-bottom:30px;">
+        <div style="font-size:2.5rem;margin-bottom:12px;">&#10003;</div>
+        <h3 style="font-family:'Cinzel',serif;color:#15803d;margin-bottom:8px;">Application Submitted!</h3>
+        <p style="color:#166534;">JazakAllah khayran for your application. Our admissions team will contact you within 3–5 working days, in sha Allah.</p>
+      </div>
+
+      <div class="form-card" id="applicationForm">
+        <div style="text-align:center;margin-bottom:32px;">
+          <span class="section-label">Student Registration</span>
+          <h2 class="section-title">Application <span>Form</span></h2>
+          <div class="section-line center"></div>
+          <p style="font-size:0.9rem;color:var(--text-mid);">All fields marked with <span style="color:#c0392b;">*</span> are required.</p>
+        </div>
+
+        <form onsubmit="handleSubmit(event)" novalidate>
+
+          <!-- PERSONAL DETAILS -->
+          <h3 style="font-family:'Cinzel',serif;font-size:0.9rem;font-weight:700;color:var(--gold-dark);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px;padding-bottom:10px;border-bottom:1px solid var(--border);">
+            Personal Details
+          </h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name <span style="color:#c0392b;">*</span></label>
+              <input type="text" id="firstName" name="firstName" placeholder="e.g. Ahmad" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name <span style="color:#c0392b;">*</span></label>
+              <input type="text" id="lastName" name="lastName" placeholder="e.g. Al-Rashid" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span style="color:#c0392b;">*</span></label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span style="color:#c0392b;">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+44 7700 000000" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dob">Date of Birth <span style="color:#c0392b;">*</span></label>
+              <input type="date" id="dob" name="dob" required />
+            </div>
+            <div class="form-group">
+              <label for="gender">Gender <span style="color:#c0392b;">*</span></label>
+              <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select gender</option>
+                <option value="male">Male (Brother)</option>
+                <option value="female">Female (Sister)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Home Address <span style="color:#c0392b;">*</span></label>
+            <input type="text" id="address" name="address" placeholder="Street, City, Postcode" required />
+          </div>
+
+          <!-- ACADEMIC DETAILS -->
+          <h3 style="font-family:'Cinzel',serif;font-size:0.9rem;font-weight:700;color:var(--gold-dark);letter-spacing:0.1em;text-transform:uppercase;margin:32px 0 20px;padding-bottom:10px;border-bottom:1px solid var(--border);">
+            Academic Details
+          </h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="programme">Programme <span style="color:#c0392b;">*</span></label>
+              <select id="programme" name="programme" required>
+                <option value="" disabled selected>Select programme</option>
+                <option value="full-time">Full-Time (3 Years)</option>
+                <option value="part-time">Part-Time (6 Years)</option>
+                <option value="weekend">Weekend Courses Only</option>
+                <option value="online">Online Programme</option>
+                <option value="summer">Summer School 2025</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="level">Preferred Entry Level <span style="color:#c0392b;">*</span></label>
+              <select id="level" name="level" required>
+                <option value="" disabled selected>Select level</option>
+                <option value="foundation">Foundation Year (Level 1)</option>
+                <option value="intermediate">Intermediate Year (Level 2)</option>
+                <option value="advanced">Advanced Year (Level 3)</option>
+                <option value="assessment">I need an assessment</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Subjects of Interest</label>
+            <div class="checkbox-group">
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="quran" /> Quran &amp; Tajweed</label>
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="hadith" /> Hadith Sciences</label>
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="fiqh" /> Islamic Jurisprudence (Fiqh)</label>
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="aqeedah" /> Aqeedah &amp; Theology</label>
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="arabic" /> Arabic Language</label>
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="tasawwuf" /> Tasawwuf &amp; Spirituality</label>
+              <label class="checkbox-item"><input type="checkbox" name="subjects" value="seerah" /> Seerah</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="arabicLevel">Current Arabic Level</label>
+            <select id="arabicLevel" name="arabicLevel">
+              <option value="" disabled selected>Select level</option>
+              <option value="none">No Arabic</option>
+              <option value="beginner">Beginner (can read Arabic)</option>
+              <option value="intermediate">Intermediate (basic grammar)</option>
+              <option value="advanced">Advanced (reads classical texts)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quranLevel">Quran Memorisation</label>
+            <select id="quranLevel" name="quranLevel">
+              <option value="" disabled selected>Select option</option>
+              <option value="none">None yet</option>
+              <option value="some">Some Surahs / Juz 'Amma</option>
+              <option value="half">1–15 Juz</option>
+              <option value="most">16–29 Juz</option>
+              <option value="complete">Complete Hafiz/Hafiza</option>
+            </select>
+          </div>
+
+          <!-- ADDITIONAL INFO -->
+          <h3 style="font-family:'Cinzel',serif;font-size:0.9rem;font-weight:700;color:var(--gold-dark);letter-spacing:0.1em;text-transform:uppercase;margin:32px 0 20px;padding-bottom:10px;border-bottom:1px solid var(--border);">
+            Additional Information
+          </h3>
+
+          <div class="form-group">
+            <label for="motivation">Why do you wish to study at Tahawiyyah Institute? <span style="color:#c0392b;">*</span></label>
+            <textarea id="motivation" name="motivation" placeholder="Tell us a little about your background, goals, and what draws you to traditional Islamic scholarship..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="referral">How did you hear about us?</label>
+            <select id="referral" name="referral">
+              <option value="" disabled selected>Select option</option>
+              <option value="friend">Friend or Family</option>
+              <option value="social">Social Media</option>
+              <option value="event">Event or Open Day</option>
+              <option value="search">Internet Search</option>
+              <option value="scholar">Recommendation from a Scholar</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-item" style="font-family:'Lato',sans-serif;font-size:0.9rem;text-transform:none;letter-spacing:0;font-weight:400;">
+              <input type="checkbox" name="consent" required />
+              I agree to the processing of my personal data in accordance with the institute's privacy policy. <span style="color:#c0392b;">*</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;font-size:0.95rem;padding:16px;">
+            Submit Application
+          </button>
+
+          <p class="form-note">
+            After submission, our admissions team will contact you within 3–5 working days, in sha Allah.<br>
+            Questions? <a href="contact.html" style="color:var(--gold-dark);">Contact us here</a>.
+          </p>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">Tahawiyyah Institute</div>
+        <div class="brand-ar">معهد الطحاوية</div>
+        <p>A centre of authentic Islamic scholarship dedicated to preserving and transmitting the traditional sciences.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="staff.html">Our Staff</a></li>
+          <li><a href="curriculum.html">Curriculum</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sciences</h4>
+        <ul>
+          <li><a href="curriculum.html">Quran &amp; Tajweed</a></li>
+          <li><a href="curriculum.html">Hadith Sciences</a></li>
+          <li><a href="curriculum.html">Islamic Fiqh</a></li>
+          <li><a href="curriculum.html">Aqeedah</a></li>
+          <li><a href="curriculum.html">Arabic Language</a></li>
+          <li><a href="curriculum.html">Tasawwuf</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@tahawiyyah.org">info@tahawiyyah.org</a></li>
+          <li><a href="tel:+441234567890">+44 1234 567 890</a></li>
+          <li><a href="#">123 Knowledge Lane, London</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 <span class="gold">Tahawiyyah Institute</span>. All rights reserved.</span>
+      <span>Built with love for the Ummah.</span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('applicationForm').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+      window.scrollTo({ top: document.getElementById('successMsg').offsetTop - 100, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events — Tahawiyyah Institute</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    Enrollments now open for the 2025–2026 academic year &nbsp;|&nbsp;
+    <a href="signup.html">Apply Today &rarr;</a>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-emblem" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="23" cy="23" r="22" stroke="#C9A227" stroke-width="2"/>
+          <polygon points="23,6 25.8,16.6 36.7,16.6 27.9,23 30.7,33.6 23,27.2 15.3,33.6 18.1,23 9.3,16.6 20.2,16.6" fill="#C9A227"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-en">Tahawiyyah Institute</span>
+          <span class="logo-ar">معهد الطحاوية</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="curriculum.html">Curriculum</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html" class="nav-cta">Enrol Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-content">
+      <span class="arabic-title">الفعاليات والبرامج</span>
+      <h1>Events &amp; Programmes</h1>
+      <p>Lectures, seminars, community gatherings, and open days — join us for a rich calendar of Islamic learning and community connection.</p>
+    </div>
+  </div>
+
+  <!-- UPCOMING EVENTS -->
+  <section class="events-section">
+    <div class="container">
+      <span class="section-label">What's Coming Up</span>
+      <h2 class="section-title">Upcoming <span>Events</span></h2>
+      <div class="section-line"></div>
+
+      <!-- FILTER BAR -->
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px;margin-top:16px;">
+        <button onclick="filterEvents('all', this)" style="padding:8px 20px;border-radius:20px;border:2px solid var(--gold);background:var(--gold);color:#fff;font-family:'Cinzel',serif;font-size:0.78rem;font-weight:700;cursor:pointer;letter-spacing:0.06em;">All Events</button>
+        <button onclick="filterEvents('lecture', this)" style="padding:8px 20px;border-radius:20px;border:2px solid var(--border);background:transparent;color:var(--text-mid);font-family:'Cinzel',serif;font-size:0.78rem;font-weight:700;cursor:pointer;letter-spacing:0.06em;">Lectures</button>
+        <button onclick="filterEvents('seminar', this)" style="padding:8px 20px;border-radius:20px;border:2px solid var(--border);background:transparent;color:var(--text-mid);font-family:'Cinzel',serif;font-size:0.78rem;font-weight:700;cursor:pointer;letter-spacing:0.06em;">Seminars</button>
+        <button onclick="filterEvents('community', this)" style="padding:8px 20px;border-radius:20px;border:2px solid var(--border);background:transparent;color:var(--text-mid);font-family:'Cinzel',serif;font-size:0.78rem;font-weight:700;cursor:pointer;letter-spacing:0.06em;">Community</button>
+        <button onclick="filterEvents('openday', this)" style="padding:8px 20px;border-radius:20px;border:2px solid var(--border);background:transparent;color:var(--text-mid);font-family:'Cinzel',serif;font-size:0.78rem;font-weight:700;cursor:pointer;letter-spacing:0.06em;">Open Days</button>
+      </div>
+
+      <div class="events-grid" id="eventsGrid">
+
+        <div class="event-card" data-category="lecture">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#128218;</span>
+            <div class="event-date-badge">26 Apr<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Lecture</span>
+            <h3>The Life &amp; Legacy of Imam al-Tahawi</h3>
+            <p>A special evening lecture by Shaykh Abdullah Al-Makki exploring the life, scholarship, and lasting influence of Imam Abu Ja'far al-Tahawi — the scholar after whom our institute is named.</p>
+            <div class="event-meta">
+              <span>&#128197; Saturday, 26 April 2025</span>
+              <span>&#128339; 7:00 PM – 9:00 PM</span>
+              <span>&#128205; Main Hall, Tahawiyyah Institute</span>
+            </div>
+            <a href="signup.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Register</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="seminar">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#128394;</span>
+            <div class="event-date-badge">3 May<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Seminar</span>
+            <h3>Arabic Weekend Intensive: Foundations of Nahw</h3>
+            <p>A weekend seminar covering the fundamentals of classical Arabic grammar (Nahw) based on the Ajurrumiyya. Suitable for complete beginners to the language.</p>
+            <div class="event-meta">
+              <span>&#128197; Sat–Sun, 3–4 May 2025</span>
+              <span>&#128339; 9:00 AM – 5:00 PM</span>
+              <span>&#128205; Seminar Room 2</span>
+            </div>
+            <a href="signup.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Register</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="openday">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#127968;</span>
+            <div class="event-date-badge">10 May<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Open Day</span>
+            <h3>Institute Open Day 2025</h3>
+            <p>Visit our institute, meet the scholars and staff, attend sample classes, and learn everything about our three-year programme. Families warmly welcome.</p>
+            <div class="event-meta">
+              <span>&#128197; Saturday, 10 May 2025</span>
+              <span>&#128339; 10:00 AM – 4:00 PM</span>
+              <span>&#128205; Full Campus</span>
+            </div>
+            <a href="signup.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Register</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="community">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#127749;</span>
+            <div class="event-date-badge">16 May<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Community</span>
+            <h3>Annual Mawlid Gathering</h3>
+            <p>Join us for a blessed evening of dhikr, nasheeds, and a talk on the mercy of the Prophet ﷺ. Open to all members of the community — brothers, sisters, and children.</p>
+            <div class="event-meta">
+              <span>&#128197; Friday, 16 May 2025</span>
+              <span>&#128339; After Isha Prayer</span>
+              <span>&#128205; Main Hall</span>
+            </div>
+            <a href="contact.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Enquire</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="lecture">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#128221;</span>
+            <div class="event-date-badge">7 Jun<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Lecture</span>
+            <h3>Hadith Series: Understanding Sahih al-Bukhari</h3>
+            <p>Part one of an ongoing lecture series by Ustadha Maryam Al-Andalusi introducing the greatest Hadith collection — its structure, methodology, and key narrations.</p>
+            <div class="event-meta">
+              <span>&#128197; Saturday, 7 June 2025</span>
+              <span>&#128339; 2:00 PM – 4:30 PM</span>
+              <span>&#128205; Lecture Hall A</span>
+            </div>
+            <a href="signup.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Register</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="seminar">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#128214;</span>
+            <div class="event-date-badge">21 Jun<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Seminar</span>
+            <h3>Tajweed Masterclass: The Rules of Madd</h3>
+            <p>A focused one-day masterclass on the elongation rules (Madd) of Quranic recitation, taught by Ustadh Nuh Al-Turki. Open to all levels — beginners to advanced.</p>
+            <div class="event-meta">
+              <span>&#128197; Saturday, 21 June 2025</span>
+              <span>&#128339; 9:30 AM – 3:30 PM</span>
+              <span>&#128205; Quran Room</span>
+            </div>
+            <a href="signup.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Register</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="community">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#127775;</span>
+            <div class="event-date-badge">5 Jul<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Community</span>
+            <h3>End of Year Graduation Ceremony</h3>
+            <p>Celebrating our graduating students from all three levels. The ceremony will include Quran recitation, student presentations, and the conferral of certificates and ijazahs.</p>
+            <div class="event-meta">
+              <span>&#128197; Saturday, 5 July 2025</span>
+              <span>&#128339; 4:00 PM – 8:00 PM</span>
+              <span>&#128205; Main Hall</span>
+            </div>
+            <a href="contact.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Enquire</a>
+          </div>
+        </div>
+
+        <div class="event-card" data-category="openday">
+          <div class="event-banner">
+            <div class="banner-geo"></div>
+            <span class="banner-emoji">&#9728;</span>
+            <div class="event-date-badge">Jul<br>2025</div>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Residential</span>
+            <h3>Summer School 2025 — 4-Week Programme</h3>
+            <p>Our annual summer residential for students aged 14–25. Four weeks of intensive Arabic, Quran, and Islamic Studies. Applications now open — spaces very limited.</p>
+            <div class="event-meta">
+              <span>&#128197; 7 July – 1 August 2025</span>
+              <span>&#128339; Full Day Programme</span>
+              <span>&#128205; Residential Campus</span>
+            </div>
+            <a href="signup.html" class="btn btn-gold" style="font-size:0.8rem;padding:10px 24px;">Apply</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section style="background:var(--white);padding:70px 24px;">
+    <div class="container">
+      <div style="max-width:600px;margin:0 auto;text-align:center;">
+        <span class="section-label">Stay Informed</span>
+        <h2 class="section-title">Never Miss an <span>Event</span></h2>
+        <div class="section-line center"></div>
+        <p style="color:var(--text-mid);margin-bottom:28px;">Subscribe to our newsletter to receive updates on upcoming events, new courses, and institute news directly to your inbox.</p>
+        <form style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;" onsubmit="handleSubscribe(event)">
+          <input type="email" placeholder="Your email address" required
+            style="flex:1;min-width:240px;padding:13px 18px;border:1px solid var(--border);border-radius:4px;font-size:0.95rem;outline:none;font-family:'Lato',sans-serif;" />
+          <button type="submit" class="btn btn-gold" style="white-space:nowrap;">Subscribe</button>
+        </form>
+        <p id="subscribeMsg" style="margin-top:14px;font-size:0.85rem;color:var(--gold-dark);display:none;">
+          JazakAllah khayran! You have been subscribed.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <div class="container text-center">
+      <h2>Join Our Community</h2>
+      <p>Become a student and be part of all our events, classes, and gatherings throughout the year.</p>
+      <a href="signup.html" class="btn btn-white">Enrol Today</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">Tahawiyyah Institute</div>
+        <div class="brand-ar">معهد الطحاوية</div>
+        <p>A centre of authentic Islamic scholarship dedicated to preserving and transmitting the traditional sciences.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="staff.html">Our Staff</a></li>
+          <li><a href="curriculum.html">Curriculum</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sciences</h4>
+        <ul>
+          <li><a href="curriculum.html">Quran &amp; Tajweed</a></li>
+          <li><a href="curriculum.html">Hadith Sciences</a></li>
+          <li><a href="curriculum.html">Islamic Fiqh</a></li>
+          <li><a href="curriculum.html">Aqeedah</a></li>
+          <li><a href="curriculum.html">Arabic Language</a></li>
+          <li><a href="curriculum.html">Tasawwuf</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@tahawiyyah.org">info@tahawiyyah.org</a></li>
+          <li><a href="tel:+441234567890">+44 1234 567 890</a></li>
+          <li><a href="#">123 Knowledge Lane, London</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 <span class="gold">Tahawiyyah Institute</span>. All rights reserved.</span>
+      <span>Built with love for the Ummah.</span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    function filterEvents(category, btn) {
+      // Update button styles
+      document.querySelectorAll('[onclick^="filterEvents"]').forEach(b => {
+        b.style.background = 'transparent';
+        b.style.color = 'var(--text-mid)';
+        b.style.borderColor = 'var(--border)';
+      });
+      btn.style.background = 'var(--gold)';
+      btn.style.color = '#fff';
+      btn.style.borderColor = 'var(--gold)';
+
+      // Filter cards
+      document.querySelectorAll('.event-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function handleSubscribe(e) {
+      e.preventDefault();
+      document.getElementById('subscribeMsg').style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Tahawiyyah Institute</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    Enrollments now open for the 2025–2026 academic year &nbsp;|&nbsp;
+    <a href="signup.html">Apply Today &rarr;</a>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-emblem" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="23" cy="23" r="22" stroke="#C9A227" stroke-width="2"/>
+          <polygon points="23,6 25.8,16.6 36.7,16.6 27.9,23 30.7,33.6 23,27.2 15.3,33.6 18.1,23 9.3,16.6 20.2,16.6" fill="#C9A227"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-en">Tahawiyyah Institute</span>
+          <span class="logo-ar">معهد الطحاوية</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="curriculum.html">Curriculum</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="signup.html" class="nav-cta">Enrol Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-content">
+      <span class="arabic-title">تواصل معنا</span>
+      <h1>Get in Touch</h1>
+      <p>Whether you have a question about admissions, courses, events, or anything else — our team is here to help. We aim to respond within two working days.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+          <span class="section-label">Reach Us</span>
+          <h2 class="section-title">Contact <span>Information</span></h2>
+          <div class="section-line"></div>
+          <p style="color:var(--text-mid);margin-bottom:32px;">We welcome all enquiries. You can reach us by email, phone, or by visiting the institute during opening hours.</p>
+
+          <div class="info-block">
+            <div class="info-icon">&#128205;</div>
+            <div class="info-text">
+              <h4>Address</h4>
+              <p>123 Knowledge Lane<br>Whitechapel, London<br>E1 4RT, United Kingdom</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-icon">&#9993;</div>
+            <div class="info-text">
+              <h4>Email</h4>
+              <a href="mailto:info@tahawiyyah.org">info@tahawiyyah.org</a><br>
+              <a href="mailto:admissions@tahawiyyah.org">admissions@tahawiyyah.org</a>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-icon">&#128222;</div>
+            <div class="info-text">
+              <h4>Phone</h4>
+              <a href="tel:+441234567890">+44 1234 567 890</a>
+              <p style="font-size:0.82rem;margin-top:4px;">Mon–Fri: 9:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-icon">&#128338;</div>
+            <div class="info-text">
+              <h4>Opening Hours</h4>
+              <p>Monday – Friday: 9:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 2:00 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+
+          <!-- SOCIAL -->
+          <h4 style="font-family:'Cinzel',serif;font-size:0.82rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-dark);margin-bottom:12px;">Follow Us</h4>
+          <div class="social-row">
+            <a href="#" class="social-btn" title="Facebook">&#128241;</a>
+            <a href="#" class="social-btn" title="Instagram">&#128247;</a>
+            <a href="#" class="social-btn" title="Twitter/X">&#128330;</a>
+            <a href="#" class="social-btn" title="YouTube">&#127910;</a>
+            <a href="#" class="social-btn" title="WhatsApp">&#128172;</a>
+          </div>
+
+          <!-- MAP PLACEHOLDER -->
+          <div class="map-placeholder">
+            <span>&#128205;</span>
+            <p>123 Knowledge Lane, Whitechapel, London</p>
+            <p style="font-size:0.78rem;opacity:0.6;">Map coming soon</p>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div>
+          <div class="form-card">
+            <span class="section-label">Send a Message</span>
+            <h2 class="section-title">Write to <span>Us</span></h2>
+            <div class="section-line"></div>
+
+            <!-- Success message -->
+            <div id="contactSuccess" style="display:none;background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:24px;text-align:center;margin-bottom:20px;">
+              <div style="font-size:2rem;margin-bottom:8px;">&#10003;</div>
+              <h3 style="font-family:'Cinzel',serif;color:#15803d;margin-bottom:6px;">Message Sent!</h3>
+              <p style="color:#166534;font-size:0.9rem;">JazakAllah khayran. We will respond within two working days, in sha Allah.</p>
+            </div>
+
+            <form onsubmit="handleContact(event)" id="contactForm">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cFirstName">First Name <span style="color:#c0392b;">*</span></label>
+                  <input type="text" id="cFirstName" placeholder="Ahmad" required />
+                </div>
+                <div class="form-group">
+                  <label for="cLastName">Last Name <span style="color:#c0392b;">*</span></label>
+                  <input type="text" id="cLastName" placeholder="Al-Rashid" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cEmail">Email Address <span style="color:#c0392b;">*</span></label>
+                <input type="email" id="cEmail" placeholder="your@email.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="cPhone">Phone Number</label>
+                <input type="tel" id="cPhone" placeholder="+44 7700 000000" />
+              </div>
+
+              <div class="form-group">
+                <label for="cSubject">Subject <span style="color:#c0392b;">*</span></label>
+                <select id="cSubject" required>
+                  <option value="" disabled selected>Select a subject</option>
+                  <option value="admissions">Admissions Enquiry</option>
+                  <option value="curriculum">Curriculum / Courses</option>
+                  <option value="events">Events &amp; Programmes</option>
+                  <option value="finance">Fees &amp; Finance</option>
+                  <option value="scholar">Speak with a Scholar</option>
+                  <option value="general">General Enquiry</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="cMessage">Message <span style="color:#c0392b;">*</span></label>
+                <textarea id="cMessage" placeholder="As-salamu alaykum. I would like to ask about..." required style="min-height:140px;"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-item" style="font-family:'Lato',sans-serif;font-size:0.88rem;text-transform:none;letter-spacing:0;font-weight:400;">
+                  <input type="checkbox" required />
+                  I consent to Tahawiyyah Institute storing my submitted information to respond to my enquiry. <span style="color:#c0392b;">*</span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-gold" style="width:100%;font-size:0.95rem;padding:15px;">
+                Send Message
+              </button>
+
+            </form>
+          </div>
+
+          <!-- FAQ SNIPPET -->
+          <div style="margin-top:32px;">
+            <h3 style="font-family:'Cinzel',serif;font-size:1rem;font-weight:700;margin-bottom:20px;color:var(--text-dark);">Frequently Asked Questions</h3>
+
+            <details style="border:1px solid var(--border);border-radius:6px;margin-bottom:10px;overflow:hidden;">
+              <summary style="padding:14px 18px;cursor:pointer;font-family:'Cinzel',serif;font-size:0.88rem;font-weight:700;background:var(--cream);color:var(--text-dark);">Is there a minimum age requirement?</summary>
+              <p style="padding:14px 18px;font-size:0.88rem;color:var(--text-mid);">The full programme is open to students aged 16 and above. Our Summer School accepts students from age 14. Weekend classes are open to all ages.</p>
+            </details>
+
+            <details style="border:1px solid var(--border);border-radius:6px;margin-bottom:10px;overflow:hidden;">
+              <summary style="padding:14px 18px;cursor:pointer;font-family:'Cinzel',serif;font-size:0.88rem;font-weight:700;background:var(--cream);color:var(--text-dark);">Do I need to know Arabic to enrol?</summary>
+              <p style="padding:14px 18px;font-size:0.88rem;color:var(--text-mid);">No prior Arabic knowledge is required for the Foundation Year. We teach Arabic from scratch as part of the curriculum.</p>
+            </details>
+
+            <details style="border:1px solid var(--border);border-radius:6px;margin-bottom:10px;overflow:hidden;">
+              <summary style="padding:14px 18px;cursor:pointer;font-family:'Cinzel',serif;font-size:0.88rem;font-weight:700;background:var(--cream);color:var(--text-dark);">Are online classes available?</summary>
+              <p style="padding:14px 18px;font-size:0.88rem;color:var(--text-mid);">Yes — we offer a full online programme with live-streamed classes and recorded sessions for students who cannot attend in person.</p>
+            </details>
+
+            <details style="border:1px solid var(--border);border-radius:6px;overflow:hidden;">
+              <summary style="padding:14px 18px;cursor:pointer;font-family:'Cinzel',serif;font-size:0.88rem;font-weight:700;background:var(--cream);color:var(--text-dark);">Is financial assistance available?</summary>
+              <p style="padding:14px 18px;font-size:0.88rem;color:var(--text-mid);">We have a limited number of scholarship and bursary places for students demonstrating financial need. Please contact our admissions team to discuss.</p>
+            </details>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <div class="container text-center">
+      <h2>Ready to Take the Next Step?</h2>
+      <p>Apply for the 2025–2026 academic year and begin your journey in the traditional Islamic sciences.</p>
+      <a href="signup.html" class="btn btn-white">Apply Now</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">Tahawiyyah Institute</div>
+        <div class="brand-ar">معهد الطحاوية</div>
+        <p>A centre of authentic Islamic scholarship dedicated to preserving and transmitting the traditional sciences.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="staff.html">Our Staff</a></li>
+          <li><a href="curriculum.html">Curriculum</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sciences</h4>
+        <ul>
+          <li><a href="curriculum.html">Quran &amp; Tajweed</a></li>
+          <li><a href="curriculum.html">Hadith Sciences</a></li>
+          <li><a href="curriculum.html">Islamic Fiqh</a></li>
+          <li><a href="curriculum.html">Aqeedah</a></li>
+          <li><a href="curriculum.html">Arabic Language</a></li>
+          <li><a href="curriculum.html">Tasawwuf</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@tahawiyyah.org">info@tahawiyyah.org</a></li>
+          <li><a href="tel:+441234567890">+44 1234 567 890</a></li>
+          <li><a href="#">123 Knowledge Lane, London</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 <span class="gold">Tahawiyyah Institute</span>. All rights reserved.</span>
+      <span>Built with love for the Ummah.</span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    function handleContact(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('contactSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
